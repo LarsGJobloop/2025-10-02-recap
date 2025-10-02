@@ -20,3 +20,12 @@ rememberForm.addEventListener("submit", (event) => {
 
   rememberForm.reset();
 })
+
+const result = await fetch("http://localhost:5038/memories")
+const memories = await result.json()
+
+for (const memory of memories) {
+  const newItem = document.createElement("li")
+  newItem.textContent = memory.description
+  memoryDisplay.append(newItem)
+}
