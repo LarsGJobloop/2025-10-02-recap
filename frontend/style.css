@@ -1,0 +1,38 @@
+/* Reset default user stylesheet */
+* {
+  margin: 0;
+}
+
+.page-layout {
+  display: grid;
+  grid-template-rows: minmax(0,auto) 1fr minmax(0,auto);
+  min-height: 100vh;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.content-center {
+  justify-content: center;
+}
+
+.w-screen {
+  width: 100vw;
+}
+
+.text-center {
+  text-align: center;
+}
+
+:root {
+  --padding-base: 0.2rem
+}
+
+.p-2 {
+  padding: calc(var(--padding-base) * 2);
+}
